@@ -19,7 +19,7 @@ toolchainopts = {'openmp': True, 'usempi': True}
 
 # 'https://github.com/lammps/lammps/archive/'
 source_urls = [GITHUB_LOWER_SOURCE]
-sources = ['stable_%(version)s_update4.tar.gz',]
+sources = ['stable_%(version)s_update4.tar.gz']
 patches = ['LAMMPS-23June2022_fix-timestep-balance-example.patch']
 checksums = [
     {'stable_23Jun2022_update4.tar.gz': '42541b4dbd0d339d16ddb377e76d192bc3d1d5712fdf9e2cdc838fc980d0a0cf'},
